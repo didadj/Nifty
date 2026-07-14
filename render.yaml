@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nifty-private-demo
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python standalone_server.py
+    envVars:
+      - key: NIFTY_PASSWORD
+        sync: false
